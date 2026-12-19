@@ -1,0 +1,6 @@
+{
+  "name": "SAI TATOO",
+  "description": "SAI TATOO is a luxury custom tattoo and piercing studio in Babusapalaya, Bengaluru, Karnataka specializing in portrait, realism, black & grey, color, and sleeve artistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
